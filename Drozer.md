@@ -16,22 +16,22 @@ Then on the PC, you can connect using the drozer command
 ## Writing your own basic modules 
 (see Custom Modules section)
 
-Install
+Install   
 dz> `module install mwrlabs.develop`
 
-Setup local repo
+Setup local repo    
 dz> `module repository create /path/to/repo`
 
 
-# Custom Modules 
+# Custom Modules  
 - Execute Java from Python
 
 #### 1
-Interactive mode 
+Interactive mode    
 dz> `run auxiliary.develop.interactive`
 
 #### 2
-Writing the script and putting it into the local repo
+Writing the script and putting it into the local repo  
 
 dz> `module repository list`   
 ```
@@ -40,5 +40,5 @@ Local repositories:
 ```
 
 _The class getpackagefromuid is in a py file in the local repository_   
-dz> `run app.package.getpackagefromuid 2000`
+dz> `run app.package.getpackagefromuid 2000`   
 
