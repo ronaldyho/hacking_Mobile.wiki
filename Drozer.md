@@ -42,3 +42,7 @@ Local repositories:
 _The class getpackagefromuid is in a py file in the local repository_   
 dz> `run app.package.getpackagefromuid 2000`   
 
+#### Tip
+Launch drozer with debug flag  
+$ `drozer console connect --debug`  
+
