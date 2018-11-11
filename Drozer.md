@@ -18,3 +18,8 @@ By adding the flag component, we can choose the app to execute our intent
 dz>
 `run app.activity.start --action android.intent.action.VIEW --data-uri http://www.google.com --component com.android.browser`
 
+The following will show a list of system settings content provider from Drozer, that can be queried from any application  
+
+dz>
+`run app.provider.query content://settings/system`
+
