@@ -1,0 +1,6 @@
+Three types of App Start:
+- Cold start, when your app hasn’t been used recently and isn’t cached in memory
+- Warm start, when your app is in memory, but the Activity needs to be recreated
+- Hot start, when the app and Activity are in memory when the user navigated back to the app.
+
+_https://medium.com/googleplaydev/https-medium-com-googleplaydev-how-to-fix-app-quality-issues-with-android-vitals-part-2-7ba6ebe646ab_
