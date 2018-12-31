@@ -20,3 +20,7 @@ AXMLPrinter2
 Drozer
 `run app.package.manifest com.mwr.dzz`
 
+
+# Capture events 
+
+`uiautomator events`
