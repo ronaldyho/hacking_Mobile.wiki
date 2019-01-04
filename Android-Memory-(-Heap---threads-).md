@@ -1,6 +1,7 @@
 
 0. Training 
-Analysing the JVM & thread dumps, http://javaeesupportpatterns.blogspot.com/2011/11/how-to-analyze-thread-dump-part-1.html
+Analysing the JVM & thread dumps, http://javaeesupportpatterns.blogspot.com/2011/11/how-to-analyze-thread-dump-part-1.html  
+Part 1 : https://www.youtube.com/watch?v=1qzHSEjU8Hc
 
 1. Understanding the different terms 
 Heap Dump and Thread Dump explanation, ORACLE, _https://middlewarebyashok.wordpress.com/2016/03/19/heap-dump-and-threaddump-and-core-dump-explanations/_
