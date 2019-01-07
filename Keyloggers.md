@@ -1,6 +1,7 @@
 Software Keyloggers 
 
 * Application keylogger
+   * EV tool against /dev/input ( http://manpages.ubuntu.com/manpages/trusty/man1/evtest.1.html )
 * Kernel keylogger
 * Rootkit keylogger
 * Device driver keylogger 
