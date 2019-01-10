@@ -19,10 +19,10 @@ Side-channel Attack, attacking the Kernel and Linux Interrupt handling
 ----
 This was almost god-sent. I found a research paper, git and other documentation on this topic:
 
-GIT | https://github.com/IAIK/keydrown
-PDF | https://arxiv.org/abs/1706.06381
-VIDEO | https://www.youtube.com/watch?v=limElEZNdS8
-SLIDE | https://misc0110.net/web/files/keydrown_slides.pdf
+GIT | https://github.com/IAIK/keydrown  
+PDF | https://arxiv.org/abs/1706.06381   
+VIDEO | https://www.youtube.com/watch?v=limElEZNdS8  
+SLIDE | https://misc0110.net/web/files/keydrown_slides.pdf  
 
 Some points from the docs/video 
 * Interrupt-timing attacks  
