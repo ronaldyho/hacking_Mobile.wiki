@@ -43,7 +43,3 @@ Software Keyloggers
 * Device driver keylogger 
 * Hypervisor-based keylogger 
 * Form-grabbing based keylogger 
-
-***
-
-***
