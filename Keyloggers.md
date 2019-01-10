@@ -4,7 +4,8 @@ Most keyboard applications come with autocomplete, and autocomplete (on most sol
 
 Accessibility permissions & adbd 
 ----
-Accessibility permissions can be easily abused to capture keystrokes and screenshots. There was a time when Google even [considered removing them from Google Play Store|https://www.xda-developers.com/google-threatening-removal-accessibility-services-play-store/].
+Accessibility permissions can be easily abused to capture keystrokes and screenshots. There was a time when Google even considered removing them from Google Play Store.  
+(https://www.xda-developers.com/google-threatening-removal-accessibility-services-play-store/)
 
 ADB tools, like uiautomator, can capture screen taps and some keystrokes too.
 
