@@ -11,3 +11,6 @@ Heap Dump (Android), 4 Jun 2018, https://blog.heaphero.io/2018/06/04/how-to-capt
 
 Heap Hero, http://heaphero.io/
 
++Tools to handle .hprof files+
+- Android Studio
+- http://www.eclipse.org/mat/
