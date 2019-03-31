@@ -32,7 +32,9 @@ $ hprof-conv dump.hprof converted-dump.hprof
 Next, we can read the converted file using Eclipse MAT 
 - http://www.eclipse.org/mat/
 
-Other resources:   
+----
+
+# Resources:   
 Heap Hero, http://heaphero.io/
 
 
