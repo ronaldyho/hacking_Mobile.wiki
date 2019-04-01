@@ -10,6 +10,7 @@ Heap Dump and Thread Dump explanation, ORACLE, _https://middlewarebyashok.wordpr
 ADB, https://stackoverflow.com/questions/25795458/is-it-possible-to-trigger-an-android-heap-dump-from-the-command-line   
 [Also] Heap Dump (Android), 4 Jun 2018, https://blog.heaphero.io/2018/06/04/how-to-capture-heap-dump-from-android-app-3-options/
 
+_Following method works on debug apps_
 ```
 $ adb shell am dumpheap <PID> <HEAP-DUMP-FILE-PATH>  
   PID: Your Android App Process Id
