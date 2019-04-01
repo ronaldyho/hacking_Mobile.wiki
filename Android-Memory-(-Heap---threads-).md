@@ -38,6 +38,14 @@ $ hprof-conv dump.hprof converted-dump.hprof
 Next, we can read the converted file using Eclipse MAT 
 - http://www.eclipse.org/mat/
 
+-OR-
+
+In our case, we can simply use the strings command:    
+https://sensepost.com/blog/2013/poking-around-in-android-memory/
+```
+$ strings sample.hprof > sample_hprof_strings.txt
+```
+
 ----
 
 # Resources:   
