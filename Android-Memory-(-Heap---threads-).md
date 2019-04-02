@@ -8,21 +8,21 @@ Heap Dump and Thread Dump explanation, ORACLE, _https://middlewarebyashok.wordpr
 
 # 2. Aids to capture the dump file 
 
-1 ADB
+1 ADB   
 Trigger dump from commandline, https://stackoverflow.com/questions/25795458/is-it-possible-to-trigger-an-android-heap-dump-from-the-command-line   
 [Also] Heap Dump (Android), 4 Jun 2018, https://blog.heaphero.io/2018/06/04/how-to-capture-heap-dump-from-android-app-3-options/
 
-_Following method works on debug apps_
+_Following method works on debug apps_   
 ```
 $ adb shell am dumpheap <PID> <HEAP-DUMP-FILE-PATH>  
   PID: Your Android App Process Id
   HEAP-DUMP-FILE-PATH: Location where heap dump file should be generated
 
-Example:
+Example:   
 $ adb shell am dumpheap 1769 /data/local/tmp/android.hprof
 ```
 
-2 Memory Forensics tool 
+2 Memory Forensics tool    
 https://github.com/MobileForensicsResearch/mem 
 
 # 3. Reading the dump file 
