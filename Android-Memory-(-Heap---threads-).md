@@ -1,3 +1,5 @@
+https://github.com/ronaldyho/hacking_android/blob/master/Dark%20Arts%20aganist%20Android%20Apps.md
+***
 
 # 0. Training 
 Analysing the JVM & thread dumps, http://javaeesupportpatterns.blogspot.com/2011/11/how-to-analyze-thread-dump-part-1.html  
