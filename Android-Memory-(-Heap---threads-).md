@@ -27,10 +27,10 @@ $ adb shell am dumpheap 1769 /data/local/tmp/android.hprof
 2 Memory Forensics tool    
 https://github.com/MobileForensicsResearch/mem 
 
-3 Monitor tool with Android SDK
-WINDOWS ... 
-MACOS /Users/admin/Library/Android/sdk/tools/Monitor
-https://securingtomorrow.mcafee.com/business/pen-testing-android-apps-part-5-analyzing-heap-dump/
+3 Monitor tool with Android SDK     
+WINDOWS ...    
+MACOS /Users/admin/Library/Android/sdk/tools/Monitor    
+https://securingtomorrow.mcafee.com/business/pen-testing-android-apps-part-5-analyzing-heap-dump/   
 
 # 3. Reading the dump file 
 Converting the dump file :   
