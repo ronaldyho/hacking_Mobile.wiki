@@ -8,3 +8,11 @@ _https://medium.com/googleplaydev/https-medium-com-googleplaydev-how-to-fix-app-
 JAD Java Decompiler
 ----
 https://varaneckas.com/jad/
+
+Static Analysis
+----
+Radare | https://www.nowsecure.com/blog/2016/11/21/android-malware-analysis-radare-triada-trojan/
+
+Dynamic Analysis
+----
+...
