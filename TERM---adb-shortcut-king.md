@@ -9,6 +9,12 @@ Getting all the permission lists
 
 `run app.package.shareduid -u 100XX`
 
+Capture screenshot to local drive 
+`adb exec-out screencap -p > screen.png`
+
+Capture video (throttle bit rate)
+`adb shell screenrecord –bit-rate 12000000 /sdcard/screen.mp4`
+
 # Retrieve manifest 
 
 aapt (not xml output)
