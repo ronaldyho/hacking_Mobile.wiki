@@ -1,0 +1,14 @@
+# Install OS image / Firmware 
+Quick links to some of the tools necessary to reflash Android devices 
+
+## DOWNLOAD the latest firmware
+**Samsung**
+
+Frija tool (WIN)     
+https://forum.xda-developers.com/s10-plus/how-to/tool-frija-samsung-firmware-downloader-t3910594
+
+## SIDELOAD via tool 
+**Samsung**
+
+Odin tool     
+https://odindownload.com/download/
