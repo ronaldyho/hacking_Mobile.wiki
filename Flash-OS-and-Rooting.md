@@ -14,3 +14,9 @@ https://updato.com
 
 Odin tool     
 https://odindownload.com/download/
+
+## Download IPSW for iOS 
+
+Downloading the IPSW to be loaded via XCode (or iTunes)
+https://ipsw.dev/ios/14.x/
+
