@@ -30,14 +30,17 @@ PVBB.YYMMDD.bbb[.Cn]
 - bbb identifies individual versions related to the same date code, sequentially starting with 001.
 - Cn is an optional, alphanumeric that identifies a hotfix on top of an existing PVBB.YYMMDD.bbb build, starting from A1.
 
-AP - Application Processor or PDA
-CP - Core Processor / Modem 
-BL - Bootloader 
-PIT - Partition information table 
-CSC - Consumer Software Customization
-USERDATA - is where all the Carrier customizations are 
+### Components 
+* AP / PDA - Application Processor (System Partition) 
+* CP - Core Processor / Modem 
+* BL - Bootloader 
+* PIT - Partition information table 
+* CSC - Consumer Software Customization; Flashing HOME CSC file keeps data intact; using the other CSC will wipe data.
+* USERDATA - is where all the Carrier customizations are.  Flashing USERDATA will also wipe data.
 
-### Note that sometimes you might not be able to downgrade from a higher Android version to a lower one. One of the reasons may be that your current bootloader version is higher than your target's version. 
+
+### Components and its numbers 
+Note that sometimes you might not be able to downgrade from a higher Android version to a lower one. One of the reasons may be that your current bootloader version is higher than your target's version. 
 
 https://forum.xda-developers.com/t/g960u-and-g960u1-firmware-links-here.3763388/
 
@@ -47,8 +50,26 @@ https://forum.xda-developers.com/t/g960u-and-g960u1-firmware-links-here.3763388/
 - want to convert from U1 firmware to carrier U firmware
 - want to convert from one carrier's U firmware (with all apps and bloatware) to a different carrier's U firmware (with all apps and bloatware)
 
+**PDA / AP**
+```
+G930F XX U2E REM
+G973F XX U9D TJA
 
+As shown in the image the first 5 letters (eg: G930F) is your phone's model number. 
+The next two letters (eg: XX) denotes the country/ region code. 
+Now the next 3 letters denotes the bootloader version (eg: U2E) of your phone, in this example the bootloader version is "2". 
+The last 3 letters denotes the release date (REM), in the example "R" means "2018", "E" means May and "M" means the date.
+```
 
+**CSC**
+```
+A700FD OLB 1BOJ1
+
+As shown in the above image "A700FD" denotes Galaxy A7 2015 dual SIM model 
+and the country code "OLB" denotes Malaysia, Philippines, Thailand or Vietnam
+```
+
+REFERENCE: https://www.samsungsfour.com/tutorials/all-samsung-galaxy-firmware-pda-and-csc-codes-list-with-detailed-explanation.html
 
 ----
 
