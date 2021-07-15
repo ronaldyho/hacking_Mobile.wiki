@@ -42,14 +42,6 @@ PVBB.YYMMDD.bbb[.Cn]
 ### Components and its numbers 
 Note that sometimes you might not be able to downgrade from a higher Android version to a lower one. One of the reasons may be that your current bootloader version is higher than your target's version. 
 
-https://forum.xda-developers.com/t/g960u-and-g960u1-firmware-links-here.3763388/
-
-... Manually flashing via Odin, is designed for someone who:
-- want to manually update to a newer version of U firmware on their U device, either because they don't want to wait for their carrier's OTA or because OTAs aren't working on their device, or a different carrier got a new feature/patch before they did
-- want to flash U1 firmware to their U device
-- want to convert from U1 firmware to carrier U firmware
-- want to convert from one carrier's U firmware (with all apps and bloatware) to a different carrier's U firmware (with all apps and bloatware)
-
 **PDA / AP**
 ```
 G930F XX U2E REM
@@ -69,7 +61,10 @@ As shown in the above image "A700FD" denotes Galaxy A7 2015 dual SIM model
 and the country code "OLB" denotes Malaysia, Philippines, Thailand or Vietnam
 ```
 
-REFERENCE: https://www.samsungsfour.com/tutorials/all-samsung-galaxy-firmware-pda-and-csc-codes-list-with-detailed-explanation.html
+### REFERENCES
+Detailed explanation of PDA and CSC codes, https://www.samsungsfour.com/tutorials/all-samsung-galaxy-firmware-pda-and-csc-codes-list-with-detailed-explanation.html       
+About the different firmwares, https://forum.xda-developers.com/t/g960u-and-g960u1-firmware-links-here.3763388/       
+
 
 ----
 
