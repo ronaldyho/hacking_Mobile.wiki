@@ -9,6 +9,9 @@ https://forum.xda-developers.com/s10-plus/how-to/tool-frija-samsung-firmware-dow
 
 https://updato.com
 
+**MediaTek**     
+https://spflashtools.com/      
+
 ## SIDELOAD via tool 
 **Samsung**
 
@@ -16,14 +19,34 @@ Odin tool
 https://odindownload.com/download/
 
 ## Understanding the Android builds
-- Note that sometimes you might not be able to downgrade from a higher Android version to a lower one. One of the reasons may be that your current bootloader version is higher than your target's version. 
-
+### Breaking down the build numbers:
 https://source.android.com/setup/start/build-numbers     
 
-First letter --- release family, e.g. F is Froyo     
-Second letter --- branch code that allows Google to identify the exact code branch that the build was made from, and R is by convention the primary release branch      
-Third letter and the two numbers --- date code. The letter counts quarters, with A being Q1 2009. Therefore, F is Q2 2010. The two digits count days within the quarter, so F85 is June 24 2010.      
-Last letter --- individual versions related to the same date code, sequentially starting with A; A is actually implicit and usually omitted for brevity.     
+PVBB.YYMMDD.bbb[.Cn]
+- P represents the first letter of the codename of the platform release, for example, O is Oreo.
+- V represents a supported vertical. By convention, P represents the primary platform branch.
+- BB is an alphanumeric code that allows Google to identify the exact code branch the build was made from.
+- YYMMDD identifies the date when the release is branched from or synced with the development branch. It's not always the exact date at which a build was made as it's common for minor variations added to an existing build to re-use the same date code as the existing build.
+- bbb identifies individual versions related to the same date code, sequentially starting with 001.
+- Cn is an optional, alphanumeric that identifies a hotfix on top of an existing PVBB.YYMMDD.bbb build, starting from A1.
+
+AP - Application Processor or PDA
+CP - Core Processor / Modem 
+BL - Bootloader 
+PIT - Partition information table 
+CSC - Consumer Software Customization
+USERDATA - is where all the Carrier customizations are 
+
+### Note that sometimes you might not be able to downgrade from a higher Android version to a lower one. One of the reasons may be that your current bootloader version is higher than your target's version. 
+
+https://forum.xda-developers.com/t/g960u-and-g960u1-firmware-links-here.3763388/
+
+... Manually flashing via Odin, is designed for someone who:
+- want to manually update to a newer version of U firmware on their U device, either because they don't want to wait for their carrier's OTA or because OTAs aren't working on their device, or a different carrier got a new feature/patch before they did
+- want to flash U1 firmware to their U device
+- want to convert from U1 firmware to carrier U firmware
+- want to convert from one carrier's U firmware (with all apps and bloatware) to a different carrier's U firmware (with all apps and bloatware)
+
 
 
 
