@@ -1,4 +1,15 @@
-APK
+# Pre-requisite 
+
+Current as of 4 Jan '23
+
+% java -version
+`java version "1.8.0_xxx"`
+
+$ apktool
+https://ibotpeaches.github.io/Apktool/install/
+
+# APK-jutsu
+
 ```
 	[1] Decode the APK
 	$ apktool d target.apk
