@@ -2,10 +2,10 @@
 
 Current as of 4 Jan '23
 
-% java -version
+% java -version     
 `java version "1.8.0_xxx"`
 
-$ apktool
+$ apktool     
 https://ibotpeaches.github.io/Apktool/install/
 
 # APK-jutsu
