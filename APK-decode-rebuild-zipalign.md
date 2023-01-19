@@ -5,8 +5,8 @@ Current as of 4 Jan '23
 % java -version     
 `java version "1.8.0_xxx"`
 
-$ apktool     
-https://ibotpeaches.github.io/Apktool/install/
+You can install the command line tools here - https://developer.android.com/studio#command-tools     
+Or if you simply want apktool only - https://ibotpeaches.github.io/Apktool/install/      
 
 # APK-jutsu
 
