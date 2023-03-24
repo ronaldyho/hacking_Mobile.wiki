@@ -73,3 +73,17 @@ About the different firmwares, https://forum.xda-developers.com/t/g960u-and-g960
 Downloading the IPSW to be loaded via XCode (or iTunes)     
 https://ipsw.dev/ios/14.x/
 
+
+----
+
+# Rooting Android Devices 
+1. Unlock Bootloader 
+2. Load TWRP (Custom Recovery) 
+3. Load Custom Rom
+4. Install Systemless Root (i.e. Magisk via TWRP) - If you use Magisk, you will need to install Magisk Manager too 
+
+Read also 
+- SafetyNet: CTS Profile Mismatch Errors - SafetyNet Root detection checks 
+- Everything you need to know about rooting your Android phone, Updated: 15 September 2022, Last Accessed: 24 Mar 2023, https://www.androidcentral.com/root
+
+
